@@ -1,0 +1,33 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuration VS Code
+.vscode/
+
+# Fichiers confidentiels
+.env
+.env.*
+*.pem
+*.key
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers temporaires LaTeX
+*.aux
+*.out
+*.toc
+*.synctex.gz
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+# Rapport universitaire
+rapport/
