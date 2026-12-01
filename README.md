@@ -257,15 +257,11 @@ Les perspectives comprennent :
 - La comparaison avec d'autres modèles de Machine Learning.
 - L'évaluation sur des réseaux plus complexes.
 
-## Rapport du projet
 
-Le rapport détaillé est disponible dans le dossier rapport :
-
-[Consulter le rapport PDF](rapport/Rapport_NGN_SDN_IA_final.pdf)
 
 ## Auteur
 
-Malak Brahem
+Malak Brahem + Rayane Ben Hadj Slama 
 
 Mastère Recherche - Systèmes Pervasifs Intelligents
 
